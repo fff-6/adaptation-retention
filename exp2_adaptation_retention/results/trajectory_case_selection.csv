@@ -1,0 +1,2 @@
+case,file,seed,drift,duration,initial_memory_size,initial_anomalous_entries,initial_contamination,event_start,event_end_exclusive,anomaly_labeled_intervals,drift_onset,threshold,beta,n_windows,prefill_window_count,rolling_tail_recall,rolling_score_ratio,selection_rule
+median_absorption,settle_l512_s048,48,settle,l512,17,0,0.0,1124,1636,1124:1635;3118:3118;3269:3269;3417:3928,1024,3.3891202019287114e-05,5.078315734863281e-05,113,17,1.0,1.3687620280842465,seed nearest to median rolling head/tail score ratio among all five eligible seeds

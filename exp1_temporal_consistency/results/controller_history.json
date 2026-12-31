@@ -1,0 +1,155 @@
+[
+  {
+    "file": "refine-logs\\r032_p0_controller_v2.csv",
+    "n_rows": 50,
+    "n_streams": 50,
+    "columns": [
+      "file",
+      "drift",
+      "duration",
+      "static_W_vus",
+      "roll_W_vus",
+      "roll_P_vus",
+      "static_P_vus",
+      "PC_vus",
+      "PC_switched",
+      "PC_switch_t",
+      "PC_latency",
+      "S_paper_vus",
+      "D_paper_vus",
+      "static_W_fpr",
+      "roll_W_fpr",
+      "roll_P_fpr",
+      "static_P_fpr",
+      "PC_fpr",
+      "S_paper_fpr",
+      "D_paper_fpr"
+    ],
+    "parameter_sets": "default or source-specific",
+    "note": "historical variant; preserve separate sample and policy definitions"
+  },
+  {
+    "file": "refine-logs\\r032_p0_controller_v3.csv",
+    "n_rows": 50,
+    "n_streams": 50,
+    "columns": [
+      "file",
+      "drift",
+      "duration",
+      "position",
+      "static_W_vus",
+      "roll_W_vus",
+      "roll_P_vus",
+      "static_P_vus",
+      "PC_vus",
+      "PC_switched",
+      "PC_switch_t",
+      "PC_latency",
+      "S_paper_vus",
+      "D_paper_vus"
+    ],
+    "parameter_sets": "default or source-specific",
+    "note": "historical variant; preserve separate sample and policy definitions"
+  },
+  {
+    "file": "refine-logs\\r032_p0_sens_v2.csv",
+    "n_rows": 300,
+    "n_streams": 50,
+    "columns": [
+      "file",
+      "drift",
+      "duration",
+      "PC_vus",
+      "PC_switched",
+      "PC_latency",
+      "h0",
+      "alpha",
+      "PC_fpr"
+    ],
+    "parameter_sets": [
+      {
+        "h0": 24,
+        "alpha": 1.5
+      },
+      {
+        "h0": 24,
+        "alpha": 2.0
+      },
+      {
+        "h0": 40,
+        "alpha": 1.5
+      },
+      {
+        "h0": 40,
+        "alpha": 2.0
+      },
+      {
+        "h0": 56,
+        "alpha": 1.5
+      },
+      {
+        "h0": 56,
+        "alpha": 2.0
+      }
+    ],
+    "note": "historical variant; preserve separate sample and policy definitions"
+  },
+  {
+    "file": "refine-logs\\r032_p0_v4a.csv",
+    "n_rows": 40,
+    "n_streams": 40,
+    "columns": [
+      "file",
+      "dur",
+      "PC_vus_B",
+      "R",
+      "F1_cap",
+      "PC_switched"
+    ],
+    "parameter_sets": "default or source-specific",
+    "note": "historical variant; preserve separate sample and policy definitions"
+  },
+  {
+    "file": "refine-logs\\r032b_grid_v2.csv",
+    "n_rows": 300,
+    "n_streams": 50,
+    "columns": [
+      "file",
+      "drift",
+      "duration",
+      "h0",
+      "alpha",
+      "PC_vus",
+      "PC_switched",
+      "switch_cause",
+      "PC_latency"
+    ],
+    "parameter_sets": [
+      {
+        "h0": 24,
+        "alpha": 1.5
+      },
+      {
+        "h0": 24,
+        "alpha": 2.0
+      },
+      {
+        "h0": 40,
+        "alpha": 1.5
+      },
+      {
+        "h0": 40,
+        "alpha": 2.0
+      },
+      {
+        "h0": 56,
+        "alpha": 1.5
+      },
+      {
+        "h0": 56,
+        "alpha": 2.0
+      }
+    ],
+    "note": "R032b completion-switch and row-level grid summaries must not replace original cell-mean coverage"
+  }
+]

@@ -1,0 +1,5 @@
+representation,outcome,variant,n_matched_streams,rolling_minus_static_mean,median_difference,bootstrap_95_ci_low,bootstrap_95_ci_high,paired_wilcoxon_p_raw,difference_definition,note,paired_wilcoxon_p_holm
+raw,adaptation,pure,20,0.0,0.0,0.0,0.0,1.0,rolling minus static on 1-FPR,pairing is within a stream across policies; anomaly and pure variants are not seed-paired,1.0
+raw,retention,anom,20,0.0,0.0,0.0,0.0,1.0,rolling minus static on tail recall,pairing is within a stream across policies; anomaly and pure variants are not seed-paired,1.0
+stats,adaptation,pure,20,0.95,1.0,0.85,1.0,1.3071845366763019e-05,rolling minus static on 1-FPR,pairing is within a stream across policies; anomaly and pure variants are not seed-paired,5.2287381467052075e-05
+stats,retention,anom,20,-0.9574999999999999,-1.0,-1.0,-0.885,1.710949618861992e-05,rolling minus static on tail recall,pairing is within a stream across policies; anomaly and pure variants are not seed-paired,5.2287381467052075e-05

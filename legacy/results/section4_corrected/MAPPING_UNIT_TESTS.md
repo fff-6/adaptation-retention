@@ -1,0 +1,24 @@
+- PASS | eff==32: 与原实现逐点一致 
+- PASS | eff==32: 无 NaN 
+- PASS | eff==32: b_i == a_t*(i)（公式逐点） 
+- PASS | eff>32: 空隙区 = 前窗口分数（hold） 
+- PASS | eff>32: 原实现空隙为线性插值（对照，确认差异存在） 
+- PASS | eff>32: 无插值中间值 
+- PASS | eff>32: 公式逐点一致 
+- PASS | eff>W: [W, 1312) 全部 hold 窗口0 分数 
+- PASS | eff>W: [1312, 2112) hold 窗口1 
+- PASS | eff>W: terminal hold 窗口2 
+- PASS | nonuniform: [512,544)=1 
+- PASS | nonuniform: [544,712)=2（hold 至下一窗口） 
+- PASS | nonuniform: [712,812)=3 
+- PASS | nonuniform: [812,)=4 
+- PASS | first-available index = W=512 
+- PASS | warm-up [0,512) = 首个可用窗口分数 
+- PASS | terminal 保持最后可用分数 
+- PASS | assert len(scores)==len(starts) 
+- PASS | 因果属性（原实现, eff>32）: 违反（空隙点受未来窗口影响） 
+- PASS | 因果属性（修正实现, eff>32）: 全部成立 
+- PASS | 因果属性（原实现, eff==32）: 成立 
+- PASS | 因果属性（修正实现, eff==32）: 成立 
+
+## 结果：全部通过

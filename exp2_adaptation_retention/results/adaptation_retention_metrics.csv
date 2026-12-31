@@ -1,0 +1,17 @@
+drift_transition_points,representation,memory_policy,adaptation_mean_1_minus_post_fpr,adaptation_sd,adaptation_n,post_drift_fpr_mean,retention_tail_recall_mean,retention_sd,retention_n,pairing,source
+0,raw,rolling,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+0,raw,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+0,stats,rolling,1.0,0.0,5,0.0,0.05,0.1118033988749895,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+0,stats,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+128,raw,rolling,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+128,raw,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+128,stats,rolling,1.0,0.0,5,0.0,0.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+128,stats,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+512,raw,rolling,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+512,raw,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+512,stats,rolling,1.0,0.0,5,0.0,0.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+512,stats,static,0.19999999999999996,0.44721359549995804,5,0.8,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+1024,raw,rolling,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+1024,raw,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+1024,stats,rolling,1.0,0.0,5,0.0,0.12,0.2683281572999748,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv
+1024,stats,static,0.0,0.0,5,1.0,1.0,0.0,5,configuration matched; independent seed sets across pure/anomaly variants,refine-logs/r045_p1_drift_scale.csv

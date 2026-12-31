@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "When Adaptation Absorbs Anomalies: Understanding the Adaptation–Retention Dilemma in Memory-Based Online Anomaly Detection"
+authors:
+  - family-names: Zhang
+    given-names: Kaishuo
+  - family-names: Lu
+    given-names: Tianliang
+  - family-names: Han
+    given-names: Zeyuan
+year: 2026
+note: "Manuscript under submission. Reproducibility package."

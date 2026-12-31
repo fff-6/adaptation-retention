@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "S_full",
+    "S_roll"
+  ],
+  "n_seeds": 5,
+  "selection": "all settle/L512 streams; archived event-selection rule unchanged",
+  "memory_label": "any anomaly overlap of source window; diagnostic only",
+  "not_computed": "No threshold or recall inferred; residual-times-patch arm not re-run",
+  "numerical_check": "selected event scores must match archive within1e-6",
+  "manuscript_replaced": false
+}

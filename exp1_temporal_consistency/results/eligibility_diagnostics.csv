@@ -1,0 +1,351 @@
+file,initial_windows,calibration_windows,evaluation_points,eligible,exclusion_reasons
+001_NAB_id_1_Facility_tr_1007_1st_2014,17,31,1952,True,
+002_NAB_id_2_WebService_tr_1500_1st_4106,17,31,3936,True,
+005_NAB_id_5_Traffic_tr_594_1st_1645,17,31,320,False,fewer than512 evaluation points
+006_NAB_id_6_Traffic_tr_2579_1st_5839,17,31,8256,True,
+008_NAB_id_8_Synthetic_tr_1007_1st_2734,17,31,1952,True,
+009_NAB_id_9_Traffic_tr_500_1st_438,17,31,96,False,fewer than512 evaluation points
+010_NAB_id_10_WebService_tr_500_1st_271,16,0,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+011_NAB_id_11_Facility_tr_1007_1st_1526,17,31,1952,True,
+013_NAB_id_13_Traffic_tr_623_1st_2084,17,31,416,False,fewer than512 evaluation points
+014_NAB_id_14_WebService_tr_500_1st_1045,17,16,0,False,fewer than512 evaluation points
+015_NAB_id_15_Synthetic_tr_1007_1st_2787,17,31,1952,True,
+016_NAB_id_16_Environment_tr_1816_1st_3540,17,31,5216,True,
+017_NAB_id_17_Synthetic_tr_1007_1st_1805,17,31,1952,True,
+018_NAB_id_18_Facility_tr_500_1st_669,17,26,0,False,fewer than512 evaluation points
+019_NAB_id_19_Facility_tr_1007_1st_1171,17,31,1952,True,
+020_NAB_id_20_Synthetic_tr_1007_1st_2679,17,31,1952,True,
+022_NAB_id_22_Facility_tr_1007_1st_2980,17,31,1952,True,
+023_NAB_id_23_Facility_tr_4512_1st_16551,17,31,16000,True,
+024_NAB_id_24_Synthetic_tr_1007_1st_2787,17,31,1952,True,
+025_NAB_id_25_WebService_tr_3958_1st_4614,17,31,13760,True,
+026_NAB_id_26_Traffic_tr_624_1st_2261,17,31,448,False,fewer than512 evaluation points
+027_NAB_id_27_Facility_tr_757_1st_2582,17,31,960,True,
+028_NAB_id_28_Facility_tr_1007_1st_3447,17,31,1952,True,
+032_WSD_id_4_WebService_tr_4559_1st_11822,17,31,8608,True,
+039_WSD_id_11_WebService_tr_1746_1st_1846,17,31,16160,True,
+040_WSD_id_12_WebService_tr_4559_1st_9714,17,31,16160,True,
+043_WSD_id_15_WebService_tr_4521_1st_6828,17,31,16032,True,
+049_WSD_id_21_WebService_tr_4297_1st_7097,17,31,15136,True,
+054_WSD_id_26_WebService_tr_2409_1st_2509,17,31,16320,True,
+058_WSD_id_30_WebService_tr_1136_1st_1236,17,31,16160,True,
+060_WSD_id_32_WebService_tr_4576_1st_4766,17,31,16256,True,
+068_WSD_id_40_WebService_tr_4549_1st_13322,17,31,16128,True,
+074_WSD_id_46_WebService_tr_990_1st_1090,17,31,16160,True,
+089_WSD_id_61_WebService_tr_1010_1st_1110,17,31,15360,True,
+094_WSD_id_66_WebService_tr_3309_1st_3914,17,31,11168,True,
+099_WSD_id_71_WebService_tr_4559_1st_14411,17,31,16160,True,
+106_WSD_id_78_WebService_tr_3363_1st_3463,17,31,16160,True,
+113_WSD_id_85_WebService_tr_500_1st_335,17,31,16192,True,
+117_WSD_id_89_WebService_tr_3251_1st_3351,17,31,14304,True,
+125_WSD_id_97_WebService_tr_2217_1st_2317,17,31,16192,True,
+130_WSD_id_102_WebService_tr_2362_1st_2462,17,31,16160,True,
+137_WSD_id_109_WebService_tr_4559_1st_14404,17,31,16160,True,
+139_WSD_id_111_WebService_tr_1701_1st_1801,17,31,16320,True,
+140_MSL_id_1_Sensor_tr_530_1st_630,17,31,352,False,fewer than512 evaluation points
+141_MSL_id_2_Sensor_tr_500_1st_550,17,31,192,False,fewer than512 evaluation points
+143_MSL_id_4_Sensor_tr_980_1st_3550,17,31,1856,True,
+144_MSL_id_5_Sensor_tr_1525_1st_4590,17,31,4032,True,
+145_MSL_id_6_Sensor_tr_530_1st_630,17,31,352,False,fewer than512 evaluation points
+147_MSL_id_8_Sensor_tr_590_1st_690,17,31,352,False,fewer than512 evaluation points
+148_MSL_id_9_Sensor_tr_883_1st_1238,17,31,1472,True,
+149_Stock_id_1_Finance_tr_500_1st_7,17,31,17952,True,
+151_Stock_id_3_Finance_tr_500_1st_62,17,31,7936,True,
+155_Stock_id_7_Finance_tr_500_1st_18,17,31,17952,True,
+156_Stock_id_8_Finance_tr_500_1st_24,17,31,7936,True,
+160_Stock_id_12_Finance_tr_500_1st_14,17,31,17952,True,
+162_Stock_id_14_Finance_tr_500_1st_4,17,31,7936,True,
+165_Stock_id_17_Finance_tr_500_1st_7,17,31,17952,True,
+166_Stock_id_18_Finance_tr_500_1st_18,17,31,17952,True,
+169_Daphnet_id_1_HumanActivity_tr_9693_1st_20732,9,16,36705,True,
+170_MITDB_id_1_Medical_tr_17675_1st_17775,1,1,497664,False,fewer than16 calibration windows
+171_MITDB_id_2_Medical_tr_50000_1st_88864,1,1,647664,False,fewer than16 calibration windows
+172_MITDB_id_3_Medical_tr_27274_1st_27374,1,1,647664,False,fewer than16 calibration windows
+173_MITDB_id_4_Medical_tr_13620_1st_13720,1,1,647664,False,fewer than16 calibration windows
+175_MITDB_id_6_Medical_tr_27274_1st_27374,1,1,647664,False,fewer than16 calibration windows
+176_MITDB_id_7_Medical_tr_6232_1st_6332,1,1,647664,False,fewer than16 calibration windows
+177_MITDB_id_8_Medical_tr_17675_1st_17775,1,1,647664,False,fewer than16 calibration windows
+178_SMD_id_1_Facility_tr_6000_1st_10609,14,26,21942,True,
+179_SMD_id_2_Facility_tr_5925_1st_17580,14,27,21644,True,
+180_SMD_id_3_Facility_tr_5925_1st_17580,14,27,21644,True,
+181_SMD_id_4_Facility_tr_5000_1st_15144,17,31,17952,True,
+183_SMD_id_6_Facility_tr_5925_1st_17580,14,27,21644,True,
+184_SMD_id_7_Facility_tr_7119_1st_15849,12,22,26386,True,
+185_SMD_id_8_Facility_tr_5000_1st_15144,17,31,17952,True,
+187_SMD_id_10_Facility_tr_5000_1st_15849,17,31,17952,True,
+188_SMD_id_11_Facility_tr_500_1st_392,14,27,21644,True,
+189_SMD_id_12_Facility_tr_5925_1st_17580,14,27,21644,True,
+190_SMD_id_13_Facility_tr_7119_1st_15849,12,22,26386,True,
+191_SMD_id_14_Facility_tr_4596_1st_4696,15,28,20640,True,
+192_SMD_id_15_Facility_tr_5925_1st_17580,14,27,21644,True,
+194_SMD_id_17_Facility_tr_5925_1st_17580,14,27,21644,True,
+195_SMD_id_18_Facility_tr_5925_1st_17580,14,27,21644,True,
+196_SMD_id_19_Facility_tr_7174_1st_21230,12,22,26616,True,
+197_SMD_id_20_Facility_tr_5000_1st_15144,17,31,17952,True,
+198_SMD_id_21_Facility_tr_5925_1st_17580,14,27,21644,True,
+199_SMD_id_22_Facility_tr_5925_1st_17580,14,27,21644,True,
+201_SMD_id_24_Facility_tr_7174_1st_21230,12,22,26616,True,
+202_SMD_id_25_Facility_tr_6250_1st_21230,13,26,22944,True,
+203_SMD_id_26_Facility_tr_7174_1st_21230,12,22,26616,True,
+204_SMD_id_27_Facility_tr_5000_1st_15144,17,31,17952,True,
+205_SMD_id_28_Facility_tr_5925_1st_17580,14,27,21644,True,
+206_SMD_id_29_Facility_tr_6250_1st_21230,13,26,22944,True,
+207_SMD_id_30_Facility_tr_7174_1st_21230,12,22,26616,True,
+208_SMD_id_31_Facility_tr_5000_1st_15144,17,31,17952,True,
+209_SMD_id_32_Facility_tr_5925_1st_17580,14,27,21644,True,
+211_SMD_id_34_Facility_tr_5925_1st_17580,14,27,21644,True,
+212_SMD_id_35_Facility_tr_5925_1st_17580,14,27,21644,True,
+213_SMD_id_36_Facility_tr_5925_1st_17580,14,27,21644,True,
+214_SMD_id_37_Facility_tr_5925_1st_17580,14,27,21644,True,
+215_SMD_id_38_Facility_tr_5925_1st_17580,14,27,21644,True,
+216_LTDB_id_1_Medical_tr_500_1st_266,4,6,97794,False,fewer than16 calibration windows
+218_LTDB_id_3_Medical_tr_500_1st_266,4,6,97794,False,fewer than16 calibration windows
+219_LTDB_id_4_Medical_tr_3618_1st_3718,4,6,97794,False,fewer than16 calibration windows
+220_LTDB_id_5_Medical_tr_500_1st_26,4,6,97794,False,fewer than16 calibration windows
+221_LTDB_id_6_Medical_tr_500_1st_26,4,6,97794,False,fewer than16 calibration windows
+222_LTDB_id_7_Medical_tr_3618_1st_3718,4,6,97794,False,fewer than16 calibration windows
+223_LTDB_id_8_Medical_tr_4456_1st_4556,4,6,97794,False,fewer than16 calibration windows
+224_LTDB_id_9_Medical_tr_4456_1st_4556,4,6,97794,False,fewer than16 calibration windows
+225_MGAB_id_1_Synthetic_tr_25000_1st_38478,4,6,97794,False,fewer than16 calibration windows
+226_MGAB_id_2_Synthetic_tr_20000_1st_45134,4,8,77928,False,fewer than16 calibration windows
+227_MGAB_id_3_Synthetic_tr_25000_1st_44340,4,6,97794,False,fewer than16 calibration windows
+228_MGAB_id_4_Synthetic_tr_25000_1st_38948,4,6,97794,False,fewer than16 calibration windows
+229_MGAB_id_5_Synthetic_tr_25000_1st_33098,4,6,97794,False,fewer than16 calibration windows
+231_MGAB_id_7_Synthetic_tr_25000_1st_35544,4,6,97794,False,fewer than16 calibration windows
+232_MGAB_id_8_Synthetic_tr_25000_1st_32708,4,6,97794,False,fewer than16 calibration windows
+233_MGAB_id_9_Synthetic_tr_25000_1st_41300,4,6,97794,False,fewer than16 calibration windows
+234_SED_id_1_Medical_tr_3740_1st_3840,17,31,17920,True,
+236_SED_id_3_Medical_tr_3740_1st_3840,8,16,37919,True,
+237_SVDB_id_1_Medical_tr_11587_1st_11687,3,5,128280,False,fewer than16 calibration windows
+238_SVDB_id_2_Medical_tr_25000_1st_71963,4,6,97794,False,fewer than16 calibration windows
+239_SVDB_id_3_Medical_tr_50000_1st_106634,2,3,228264,False,fewer than16 calibration windows
+240_SVDB_id_4_Medical_tr_18462_1st_18562,3,5,128280,False,fewer than16 calibration windows
+241_SVDB_id_5_Medical_tr_11587_1st_11687,3,5,128280,False,fewer than16 calibration windows
+243_SVDB_id_7_Medical_tr_11393_1st_11493,2,4,178163,False,fewer than16 calibration windows
+244_SVDB_id_8_Medical_tr_17803_1st_17903,3,5,128280,False,fewer than16 calibration windows
+245_SVDB_id_9_Medical_tr_12607_1st_12707,2,4,178163,False,fewer than16 calibration windows
+246_SVDB_id_10_Medical_tr_20100_1st_68460,4,8,78264,False,fewer than16 calibration windows
+247_SVDB_id_11_Medical_tr_20100_1st_23611,4,8,78264,False,fewer than16 calibration windows
+248_SVDB_id_12_Medical_tr_18462_1st_18562,3,5,128280,False,fewer than16 calibration windows
+249_SVDB_id_13_Medical_tr_50000_1st_54982,2,3,228264,False,fewer than16 calibration windows
+250_SVDB_id_14_Medical_tr_50000_1st_107354,2,3,228264,False,fewer than16 calibration windows
+251_SVDB_id_15_Medical_tr_5421_1st_5521,2,3,228264,False,fewer than16 calibration windows
+253_SVDB_id_17_Medical_tr_17803_1st_17903,3,5,128280,False,fewer than16 calibration windows
+254_SVDB_id_18_Medical_tr_30824_1st_30924,2,3,228264,False,fewer than16 calibration windows
+255_SVDB_id_19_Medical_tr_50000_1st_54982,2,3,228264,False,fewer than16 calibration windows
+256_SVDB_id_20_Medical_tr_6264_1st_6364,2,3,228264,False,fewer than16 calibration windows
+257_TAO_id_1_Environment_tr_500_1st_3,17,31,7936,True,
+258_TAO_id_2_Environment_tr_500_1st_4,17,31,7936,True,
+260_IOPS_id_1_WebService_tr_5000_1st_11804,17,31,17952,True,
+261_IOPS_id_2_WebService_tr_2178_1st_2278,17,31,6720,True,
+262_IOPS_id_3_WebService_tr_7028_1st_7128,3,5,123078,False,fewer than16 calibration windows
+263_IOPS_id_4_WebService_tr_3482_1st_3582,3,4,146911,False,fewer than16 calibration windows
+264_IOPS_id_5_WebService_tr_11665_1st_11765,6,10,57864,False,fewer than16 calibration windows
+266_IOPS_id_7_WebService_tr_4010_1st_4110,4,7,87105,False,fewer than16 calibration windows
+267_IOPS_id_8_WebService_tr_1534_1st_1882,17,31,4064,True,
+268_IOPS_id_9_WebService_tr_6216_1st_6316,11,22,27040,True,
+269_IOPS_id_10_WebService_tr_1216_1st_1728,17,31,2816,True,
+271_IOPS_id_12_WebService_tr_500_1st_341,17,31,6720,True,
+272_IOPS_id_13_WebService_tr_3442_1st_3542,3,4,146911,False,fewer than16 calibration windows
+273_IOPS_id_14_WebService_tr_5569_1st_5669,3,4,146911,False,fewer than16 calibration windows
+274_IOPS_id_15_WebService_tr_4591_1st_4691,3,4,146911,False,fewer than16 calibration windows
+275_IOPS_id_16_WebService_tr_1482_1st_1582,17,31,6720,True,
+276_IOPS_id_17_WebService_tr_19197_1st_19297,4,7,89215,False,fewer than16 calibration windows
+277_NEK_id_1_WebService_tr_500_1st_17,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+278_NEK_id_2_WebService_tr_500_1st_64,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+279_NEK_id_3_WebService_tr_500_1st_974,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+281_NEK_id_5_WebService_tr_500_1st_974,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+282_NEK_id_6_WebService_tr_500_1st_64,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+283_NEK_id_7_WebService_tr_500_1st_777,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+284_NEK_id_8_WebService_tr_500_1st_976,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+285_NEK_id_9_WebService_tr_500_1st_780,17,1,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+286_CATSv2_id_1_Sensor_tr_17792_1st_17892,2,2,297864,False,fewer than16 calibration windows
+287_TODS_id_1_Synthetic_tr_500_1st_11,17,31,2944,True,
+288_TODS_id_2_Synthetic_tr_500_1st_65,17,31,2944,True,
+289_TODS_id_3_Synthetic_tr_500_1st_26,17,31,2944,True,
+290_TODS_id_4_Synthetic_tr_500_1st_26,17,31,2944,True,
+292_TODS_id_6_Synthetic_tr_500_1st_11,17,31,2944,True,
+293_TODS_id_7_Synthetic_tr_500_1st_7,17,31,2944,True,
+294_TODS_id_8_Synthetic_tr_500_1st_200,17,31,2944,True,
+295_TODS_id_9_Synthetic_tr_1250_1st_2046,17,31,2944,True,
+296_TODS_id_10_Synthetic_tr_500_1st_26,17,31,2944,True,
+297_TODS_id_11_Synthetic_tr_500_1st_7,17,31,2944,True,
+298_TODS_id_12_Synthetic_tr_500_1st_0,17,31,2944,True,
+299_TODS_id_13_Synthetic_tr_500_1st_65,17,31,2944,True,
+301_TODS_id_15_Synthetic_tr_500_1st_245,17,31,2944,True,
+302_Power_id_1_Facility_tr_7685_1st_7785,9,18,32949,True,
+304_UCR_id_2_Medical_tr_2499_1st_7000,17,31,7936,True,
+307_UCR_id_5_Facility_tr_29895_1st_39240,3,5,117462,False,fewer than16 calibration windows
+309_UCR_id_7_Medical_tr_3000_1st_5948,17,31,9952,True,
+310_UCR_id_8_HumanActivity_tr_2631_1st_8285,17,31,8448,True,
+311_UCR_id_9_HumanActivity_tr_16000_1st_38400,5,10,61884,False,fewer than16 calibration windows
+313_UCR_id_11_Sensor_tr_2827_1st_4711,17,31,9248,True,
+315_UCR_id_13_HumanActivity_tr_16000_1st_33070,5,10,61884,False,fewer than16 calibration windows
+316_UCR_id_14_Sensor_tr_2833_1st_5988,17,31,9280,True,
+319_UCR_id_17_Environment_tr_6166_1st_19280,13,26,22584,True,
+326_UCR_id_24_Medical_tr_1875_1st_4187,17,31,5440,True,
+331_UCR_id_29_Facility_tr_50000_1st_837400,1,1,897864,False,fewer than16 calibration windows
+332_UCR_id_30_Facility_tr_13750_1st_52600,6,12,52914,False,fewer than16 calibration windows
+334_UCR_id_32_HumanActivity_tr_1671_1st_2764,17,31,4608,True,
+339_UCR_id_37_Sensor_tr_2750_1st_5400,17,31,8928,True,
+341_UCR_id_39_HumanActivity_tr_48812_1st_128430,2,3,193188,False,fewer than16 calibration windows
+344_UCR_id_42_Sensor_tr_2851_1st_5365,17,31,9344,True,
+346_UCR_id_44_Medical_tr_7456_1st_17390,11,21,27744,True,
+349_UCR_id_47_Facility_tr_29954_1st_74900,3,5,117660,False,fewer than16 calibration windows
+355_UCR_id_53_HumanActivity_tr_48750_1st_143411,2,3,192864,False,fewer than16 calibration windows
+358_UCR_id_56_Facility_tr_10500_1st_29080,8,15,39933,False,fewer than16 calibration windows
+361_UCR_id_59_Medical_tr_3000_1st_7175,17,31,9952,True,
+364_UCR_id_62_Sensor_tr_2833_1st_5988,17,31,9280,True,
+369_UCR_id_67_Sensor_tr_2750_1st_5400,17,31,8928,True,
+371_UCR_id_69_Medical_tr_1853_1st_6200,17,31,5344,True,
+373_UCR_id_71_Sensor_tr_2827_1st_5988,17,31,9248,True,
+381_UCR_id_79_HumanActivity_tr_16000_1st_31200,5,10,61884,False,fewer than16 calibration windows
+382_UCR_id_80_Medical_tr_7500_1st_11800,11,21,27913,True,
+385_UCR_id_83_Environment_tr_2046_1st_6006,17,31,6112,True,
+387_UCR_id_85_Environment_tr_2046_1st_5549,17,31,6112,True,
+391_UCR_id_89_Medical_tr_1875_1st_5759,17,31,5440,True,
+393_UCR_id_91_Environment_tr_2046_1st_4852,17,31,6112,True,
+396_UCR_id_94_Medical_tr_1875_1st_5607,17,31,5440,True,
+400_UCR_id_98_Environment_tr_2046_1st_5391,17,31,6112,True,
+401_UCR_id_99_HumanActivity_tr_1671_1st_5920,17,31,4608,True,
+405_UCR_id_103_Sensor_tr_2827_1st_5988,17,31,9248,True,
+406_UCR_id_104_Facility_tr_20000_1st_67950,4,8,77928,False,fewer than16 calibration windows
+411_UCR_id_109_Environment_tr_2046_1st_4852,17,31,6112,True,
+415_UCR_id_113_Medical_tr_3000_1st_8612,17,31,9952,True,
+417_UCR_id_115_Sensor_tr_2750_1st_5400,17,31,8928,True,
+419_UCR_id_117_Facility_tr_3000_1st_6168,17,31,9952,True,
+420_UCR_id_118_Facility_tr_13750_1st_52600,6,12,52914,False,fewer than16 calibration windows
+421_UCR_id_119_HumanActivity_tr_48750_1st_130700,2,3,192864,False,fewer than16 calibration windows
+426_UCR_id_124_Sensor_tr_2827_1st_4711,17,31,9248,True,
+430_UCR_id_128_HumanActivity_tr_12500_1st_46500,7,12,47910,False,fewer than16 calibration windows
+432_UCR_id_130_Facility_tr_23000_1st_26970,4,7,89816,False,fewer than16 calibration windows
+436_UCR_id_134_Medical_tr_1875_1st_4526,17,31,5440,True,
+437_UCR_id_135_Medical_tr_2499_1st_8000,17,31,7936,True,
+439_UCR_id_137_HumanActivity_tr_48750_1st_110800,2,3,192864,False,fewer than16 calibration windows
+445_UCR_id_143_Environment_tr_6166_1st_19280,13,26,22584,True,
+449_UCR_id_147_Sensor_tr_2847_1st_9330,17,31,9312,True,
+452_UCR_id_150_Facility_tr_10000_1st_35774,8,16,37919,True,
+459_UCR_id_157_HumanActivity_tr_50000_1st_110260,2,3,197664,False,fewer than16 calibration windows
+463_UCR_id_161_Environment_tr_2046_1st_6006,17,31,6112,True,
+467_UCR_id_165_Environment_tr_6166_1st_19280,13,26,22584,True,
+471_UCR_id_169_Facility_tr_10000_1st_35774,8,16,37919,True,
+473_UCR_id_171_HumanActivity_tr_2617_1st_7290,17,31,8416,True,
+474_UCR_id_172_Environment_tr_2046_1st_6520,17,31,6112,True,
+493_UCR_id_191_Sensor_tr_2847_1st_9330,17,31,9312,True,
+494_UCR_id_192_Facility_tr_22500_1st_72150,4,7,87864,False,fewer than16 calibration windows
+495_UCR_id_193_Environment_tr_2046_1st_6520,17,31,6112,True,
+496_UCR_id_194_Environment_tr_2046_1st_5391,17,31,6112,True,
+499_UCR_id_197_Environment_tr_2046_1st_5703,17,31,6112,True,
+500_UCR_id_198_Facility_tr_7482_1st_23357,11,21,27864,True,
+504_UCR_id_202_Environment_tr_2046_1st_5549,17,31,6112,True,
+506_UCR_id_204_Environment_tr_2046_1st_5549,17,31,6112,True,
+516_UCR_id_214_HumanActivity_tr_2108_1st_4702,17,31,6368,True,
+517_UCR_id_215_Facility_tr_7482_1st_24005,11,21,27864,True,
+525_UCR_id_223_Facility_tr_50000_1st_250720,2,2,297264,False,fewer than16 calibration windows
+526_UCR_id_224_Sensor_tr_2827_1st_4711,17,31,9248,True,
+530_UCR_id_228_HumanActivity_tr_16250_1st_38500,5,10,62878,False,fewer than16 calibration windows
+531_SMAP_id_1_Sensor_tr_1811_1st_4510,17,31,5184,True,
+532_SMAP_id_2_Sensor_tr_2075_1st_5550,17,31,6240,True,
+533_SMAP_id_3_Sensor_tr_2052_1st_5300,17,31,6144,True,
+534_SMAP_id_4_Sensor_tr_1968_1st_4370,17,31,5824,True,
+536_SMAP_id_6_Sensor_tr_2160_1st_5600,17,31,6592,True,
+537_SMAP_id_7_Sensor_tr_2077_1st_5394,17,31,6240,True,
+538_SMAP_id_8_Sensor_tr_2007_1st_3650,17,31,5952,True,
+539_SMAP_id_9_Sensor_tr_1857_1st_4270,17,31,5376,True,
+540_SMAP_id_10_Sensor_tr_2051_1st_4575,17,31,6144,True,
+541_SMAP_id_11_Sensor_tr_1832_1st_5300,17,31,5280,True,
+542_SMAP_id_12_Sensor_tr_1908_1st_4690,17,31,5568,True,
+544_SMAP_id_14_Sensor_tr_1978_1st_4450,17,31,5856,True,
+545_SMAP_id_15_Sensor_tr_1173_1st_2750,17,31,2624,True,
+546_SMAP_id_16_Sensor_tr_2117_1st_4770,17,31,6400,True,
+547_SMAP_id_17_Sensor_tr_2133_1st_5400,17,31,6464,True,
+548_SMAP_id_18_Sensor_tr_2094_1st_5600,17,31,6304,True,
+549_SMAP_id_19_Sensor_tr_1998_1st_2098,17,31,6528,True,
+550_SWaT_id_1_Sensor_tr_43700_1st_43800,1,2,417864,False,fewer than16 calibration windows
+551_YAHOO_id_1_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+552_YAHOO_id_2_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+555_YAHOO_id_5_WebService_tr_500_1st_730,17,20,0,False,fewer than512 evaluation points
+558_YAHOO_id_8_WebService_tr_500_1st_1125,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+562_YAHOO_id_12_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+570_YAHOO_id_20_Synthetic_tr_500_1st_658,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+571_YAHOO_id_21_Synthetic_tr_500_1st_623,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+579_YAHOO_id_29_WebService_tr_500_1st_1342,17,20,0,False,fewer than512 evaluation points
+603_YAHOO_id_53_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+644_YAHOO_id_94_WebService_tr_500_1st_1078,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+645_YAHOO_id_95_WebService_tr_500_1st_1047,17,20,0,False,fewer than512 evaluation points
+649_YAHOO_id_99_WebService_tr_500_1st_1386,17,20,0,False,fewer than512 evaluation points
+657_YAHOO_id_107_WebService_tr_500_1st_1260,17,13,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+658_YAHOO_id_108_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+672_YAHOO_id_122_WebService_tr_500_1st_857,17,20,0,False,fewer than512 evaluation points
+680_YAHOO_id_130_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+689_YAHOO_id_139_WebService_tr_500_1st_1073,17,20,0,False,fewer than512 evaluation points
+693_YAHOO_id_143_WebService_tr_500_1st_1003,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+701_YAHOO_id_151_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+723_YAHOO_id_173_WebService_tr_500_1st_1214,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+724_YAHOO_id_174_WebService_tr_500_1st_1030,17,20,0,False,fewer than512 evaluation points
+734_YAHOO_id_184_WebService_tr_500_1st_768,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+741_YAHOO_id_191_WebService_tr_500_1st_1114,17,20,0,False,fewer than512 evaluation points
+755_YAHOO_id_205_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+762_YAHOO_id_212_WebService_tr_500_1st_1055,17,20,0,False,fewer than512 evaluation points
+780_YAHOO_id_230_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+788_YAHOO_id_238_WebService_tr_500_1st_973,17,20,0,False,fewer than512 evaluation points
+797_YAHOO_id_247_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+806_YAHOO_id_256_Synthetic_tr_500_1st_893,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+807_YAHOO_id_257_WebService_tr_500_1st_1210,17,12,0,False,fewer than16 calibration windows; fewer than512 evaluation points
+810_Exathlon_id_1_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+811_Exathlon_id_2_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+812_Exathlon_id_3_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+814_Exathlon_id_5_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+815_Exathlon_id_6_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+816_Exathlon_id_7_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+817_Exathlon_id_8_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+818_Exathlon_id_9_Facility_tr_11665_1st_13484,7,14,44596,False,fewer than16 calibration windows
+819_Exathlon_id_10_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+820_Exathlon_id_11_Facility_tr_11665_1st_13484,7,14,44596,False,fewer than16 calibration windows
+821_Exathlon_id_12_Facility_tr_6985_1st_7085,7,14,44596,False,fewer than16 calibration windows
+822_Exathlon_id_13_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+823_Exathlon_id_14_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+824_Exathlon_id_15_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+826_Exathlon_id_17_Facility_tr_11665_1st_13484,7,14,44596,False,fewer than16 calibration windows
+827_Exathlon_id_18_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+828_Exathlon_id_19_Facility_tr_11663_1st_13482,7,14,44596,False,fewer than16 calibration windows
+829_Exathlon_id_20_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+830_Exathlon_id_21_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+831_Exathlon_id_22_Facility_tr_11665_1st_13484,7,14,44596,False,fewer than16 calibration windows
+832_Exathlon_id_23_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+833_Exathlon_id_24_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+834_Exathlon_id_25_Facility_tr_11665_1st_13484,7,14,44596,False,fewer than16 calibration windows
+835_Exathlon_id_26_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+836_Exathlon_id_27_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+837_Exathlon_id_28_Facility_tr_8898_1st_8998,7,14,44596,False,fewer than16 calibration windows
+838_Exathlon_id_29_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+839_Exathlon_id_30_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+840_Exathlon_id_31_Facility_tr_10766_1st_12590,8,14,40954,False,fewer than16 calibration windows
+841_Exathlon_id_32_Facility_tr_11663_1st_13482,7,14,44596,False,fewer than16 calibration windows
+842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516,11,22,27134,True,
+843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908,17,31,7008,True,
+844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566,17,31,13600,True,
+845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516,11,22,27134,True,
+846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185,15,28,20136,True,
+847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908,17,31,7008,True,
+848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577,17,31,15936,True,
+849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200,13,26,22824,True,
+850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995,17,31,12672,True,
+851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311,13,26,22784,True,
+853_OPPORTUNITY_id_12_HumanActivity_tr_808_1st_908,17,31,7008,True,
+854_OPPORTUNITY_id_13_HumanActivity_tr_1477_1st_1577,17,31,15936,True,
+855_OPPORTUNITY_id_14_HumanActivity_tr_808_1st_908,17,31,7008,True,
+856_OPPORTUNITY_id_15_HumanActivity_tr_808_1st_908,17,31,7008,True,
+857_OPPORTUNITY_id_16_HumanActivity_tr_500_1st_566,17,31,13600,True,
+858_OPPORTUNITY_id_17_HumanActivity_tr_808_1st_908,17,31,7008,True,
+859_OPPORTUNITY_id_18_HumanActivity_tr_895_1st_995,17,31,12672,True,
+860_OPPORTUNITY_id_19_HumanActivity_tr_808_1st_908,17,31,7008,True,
+861_OPPORTUNITY_id_20_HumanActivity_tr_2085_1st_2185,15,28,20136,True,
+862_OPPORTUNITY_id_21_HumanActivity_tr_500_1st_566,17,31,13600,True,
+863_OPPORTUNITY_id_22_HumanActivity_tr_808_1st_908,17,31,7008,True,
+865_OPPORTUNITY_id_24_HumanActivity_tr_2085_1st_2185,15,28,20136,True,
+866_OPPORTUNITY_id_25_HumanActivity_tr_6213_1st_7311,13,26,22784,True,
+867_OPPORTUNITY_id_26_HumanActivity_tr_808_1st_908,17,31,7008,True,
+868_OPPORTUNITY_id_27_HumanActivity_tr_2085_1st_2185,15,28,20136,True,
+869_OPPORTUNITY_id_28_HumanActivity_tr_500_1st_566,17,31,13600,True,
+870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577,17,31,15936,True,

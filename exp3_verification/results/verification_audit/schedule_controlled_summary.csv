@@ -1,0 +1,10 @@
+budget_w,mode,n_streams,queries_mean,query_min,query_max,skipped_mean,flushes_mean,writes_mean,err_write_mean,contamination_mean,tail_recall_mean,blocked_anom_mean,blocked_normal_mean
+4,no_propagation,10,27.0,27,27,0.0,27.0,66.0,0.376036866359447,0.35428952076159725,0.5,0.0,0.0
+4,original_short_circuit,10,13.0,11,15,14.0,13.0,41.0,0.1636029411764706,0.11755006768593726,0.5,49.0,7.0
+4,schedule_controlled,10,27.0,27,27,0.0,27.0,33.0,0.0,0.0,0.5,45.0,9.0
+8,no_propagation,10,14.0,14,14,0.0,14.0,70.0,0.40604575163398693,0.37130536354326676,0.5,0.0,0.0
+8,original_short_circuit,10,9.0,8,10,5.0,9.0,52.0,0.2296875,0.16934183715659748,0.5,39.5,0.5
+8,schedule_controlled,10,14.0,14,14,0.0,14.0,35.0,0.0,0.0,0.5,49.0,7.0
+16,no_propagation,10,7.0,7,7,0.0,7.0,72.0,0.4196411344781015,0.3665178571428572,0.5,0.0,0.0
+16,original_short_circuit,10,5.5,5,6,1.5,5.5,49.5,0.18292682926829268,0.10595034246575344,0.5,24.0,0.0
+16,schedule_controlled,10,7.0,7,7,0.0,7.0,42.0,0.0,0.0,0.5,45.0,0.0

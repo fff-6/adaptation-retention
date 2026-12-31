@@ -1,0 +1,9 @@
+{
+  "rows": 130464,
+  "n_events": 16308,
+  "changed_outcomes_or_delays": 5991,
+  "source_files": [
+    "EVENT_DETECTION_PER_EVENT.csv",
+    "corrected_results.jsonl"
+  ]
+}

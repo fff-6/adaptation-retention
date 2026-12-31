@@ -1,0 +1,17 @@
+{
+  "n": 20,
+  "mean_threshold16": 0.0040904451992416395,
+  "mean_threshold8": 1.9960048208045933,
+  "mean_recall16": 1.0,
+  "mean_recall8": 0.1125,
+  "mean_paired_delta": -0.8875,
+  "paired_bootstrap95": [
+    -0.95,
+    -0.8208333333333332
+  ],
+  "state_identical": true,
+  "all_scores_shared": true,
+  "mean_contamination_pre": 0.9042553191489363,
+  "mean_contamination_post": 0.925531914893617,
+  "definition": "single saved trajectory; identical16 calibration queries, references16 vs last8; score>threshold, latter half of any-hit windows after initialization"
+}

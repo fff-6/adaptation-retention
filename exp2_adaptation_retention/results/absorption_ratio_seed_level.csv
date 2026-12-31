@@ -1,0 +1,16 @@
+configuration,configuration_key,drift,duration,seed,n_segment_windows,n_head_windows,n_tail_windows,head_mean_score,tail_mean_score,denominator_epsilon,absorption_ratio,threshold_used_for_ratio
+Frozen anchor,S_full,settle,l512,45,31,15,16,2777.091225780189,2202.7424485810634,1e-12,0.7931833236634961,none; ratio is score-only
+Frozen anchor,S_full,settle,l512,46,33,16,17,2670.8099941103155,2411.259200521957,1e-12,0.9028194464747691,none; ratio is score-only
+Frozen anchor,S_full,settle,l512,47,33,16,17,3075.932285403298,2364.8407390656594,1e-12,0.7688208060651748,none; ratio is score-only
+Frozen anchor,S_full,settle,l512,48,22,11,11,1658.7852789529172,1293.7424081395234,1e-12,0.7799336204358998,none; ratio is score-only
+Frozen anchor,S_full,settle,l512,49,27,13,14,1087.135617289417,614.4084363931843,1e-12,0.5651626408167032,none; ratio is score-only
+Rolling residual x patch scorer,D_full,settle,l512,45,31,15,16,3.2132467511794776,2.9300685501395396,1e-12,0.9118716292370312,none; ratio is score-only
+Rolling residual x patch scorer,D_full,settle,l512,46,33,16,17,2.7941151192986267,3.32098120882168,1e-12,1.1885627710479294,none; ratio is score-only
+Rolling residual x patch scorer,D_full,settle,l512,47,33,16,17,2.729829505060502,2.6068622110139703,1e-12,0.9549542219323469,none; ratio is score-only
+Rolling residual x patch scorer,D_full,settle,l512,48,22,11,11,2.5750363001750176,2.6611007381983445,1e-12,1.033422611563357,none; ratio is score-only
+Rolling residual x patch scorer,D_full,settle,l512,49,27,13,14,3.122400806457636,3.337124904379415,1e-12,1.068768909320234,none; ratio is score-only
+Rolling window-KNN,S_roll,settle,l512,45,31,15,16,541.8736711370844,227.8037088479812,1e-12,0.42040003229894973,none; ratio is score-only
+Rolling window-KNN,S_roll,settle,l512,46,33,16,17,882.1256000009905,244.55371102193615,1e-12,0.277232302318016,none; ratio is score-only
+Rolling window-KNN,S_roll,settle,l512,47,33,16,17,968.9355191280104,326.95502152790175,1e-12,0.3374373372359631,none; ratio is score-only
+Rolling window-KNN,S_roll,settle,l512,48,22,11,11,818.3942034768507,292.1771154967379,1e-12,0.3570126893072528,none; ratio is score-only
+Rolling window-KNN,S_roll,settle,l512,49,27,13,14,716.0038252382011,512.6838668533832,1e-12,0.716035094760593,none; ratio is score-only

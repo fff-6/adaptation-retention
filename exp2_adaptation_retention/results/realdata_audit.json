@@ -1,0 +1,16 @@
+{
+  "candidate_events": 161,
+  "candidate_series": 80,
+  "selected_events": 69,
+  "selected_series": 34,
+  "rolling_below_static": 62,
+  "median_ratio_static": 0.9231944229111568,
+  "median_ratio_rolling": 0.4485672301484553,
+  "fpr_series": 287,
+  "fpr_static": 0.2533194938369701,
+  "fpr_rolling": 0.13147705175852276,
+  "eligible_series": 337,
+  "selected_fallback_events": 0,
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 20261229
+}

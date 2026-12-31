@@ -1,0 +1,11 @@
+{
+  "4200_benchmark_cells_within_1e6": true,
+  "97848_event_records_exact": true,
+  "event_budgets_include_all_events_and_are_monotonic": true,
+  "20_threshold_only_shared_trajectory_and_FIFO_states": true,
+  "200_causal_thresholds_use_only_pre_evaluation_scores": true,
+  "Figure2_both_arms_all5seeds_match_archive": true,
+  "19_protected_manuscript_files_unchanged": true,
+  "local_report_links_exist": 31,
+  "git_diff": "Workspace has no git repository; compare original protected-file SHA256 snapshot instead"
+}

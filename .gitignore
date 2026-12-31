@@ -1,0 +1,14 @@
+# large data (see DATA.md)
+data/
+third_party/TSB-AD/
+
+# regenerable outputs
+figures/*.pdf
+figures/*.png
+**/trajectories/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

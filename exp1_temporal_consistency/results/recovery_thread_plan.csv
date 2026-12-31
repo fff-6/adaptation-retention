@@ -1,0 +1,11 @@
+file,config,threads,adjudicated_tolerance,forward_residual
+006_NAB_id_6_Traffic_tr_2579_1st_5839,raw_static_knn,8,1e-06,0.0
+144_MSL_id_5_Sensor_tr_1525_1st_4590,raw_static_knn,16,1e-06,0.0
+188_SMD_id_11_Facility_tr_500_1st_392,raw_static_knn,24,1e-06,7.632783294297951e-17
+236_SED_id_3_Medical_tr_3740_1st_3840,static_knn,24,1e-06,1.3877787807814457e-17
+287_TODS_id_1_Synthetic_tr_500_1st_11,raw_static_knn,8,1e-06,7.771561172376096e-16
+296_TODS_id_10_Synthetic_tr_500_1st_26,raw_static_knn,8,1e-06,2.220446049250313e-16
+437_UCR_id_135_Medical_tr_2499_1st_8000,raw_static_knn,16,1e-06,0.0
+531_SMAP_id_1_Sensor_tr_1811_1st_4510,static_knn,16,1e-06,0.0
+536_SMAP_id_6_Sensor_tr_2160_1st_5600,raw_static_knn,16,1e-06,0.0
+550_SWaT_id_1_Sensor_tr_43700_1st_43800,static_knn,4,1e-06,2.7755575615628914e-16

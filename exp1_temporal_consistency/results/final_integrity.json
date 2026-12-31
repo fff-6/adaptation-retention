@@ -1,0 +1,13 @@
+{
+  "n_completed": 350,
+  "verified_cells": 4200,
+  "max_absolute_vus_difference": 9.760706657924167e-07,
+  "event_checks": 97848,
+  "event_agreement_rate": 1.0,
+  "causal_eligible": 200,
+  "causal_excluded": 150,
+  "fixed_stride_complete": 200,
+  "fixed_stride_causal": 151,
+  "manuscript_changes": [],
+  "protected_files": 19
+}

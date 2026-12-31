@@ -1,0 +1,32 @@
+protocol,file,start,end,n_points,n_positive,n_negative,reason
+benchmark_matched,009_NAB_id_9_Traffic_tr_500_1st_438,992,2144,1152,0,1152,no anomalies in evaluated interval
+benchmark_matched,010_NAB_id_10_WebService_tr_500_1st_271,992,992,0,0,0,empty interval
+causal_state,011_NAB_id_11_Facility_tr_1007_1st_1526,2048,4000,1952,0,1952,no anomalies in evaluated interval
+causal_state,058_WSD_id_30_WebService_tr_1136_1st_1236,2048,18208,16160,0,16160,no anomalies in evaluated interval
+benchmark_matched,140_MSL_id_1_Sensor_tr_530_1st_630,992,2400,1408,0,1408,no anomalies in evaluated interval
+benchmark_matched,145_MSL_id_6_Sensor_tr_530_1st_630,992,2400,1408,0,1408,no anomalies in evaluated interval
+causal_state,148_MSL_id_9_Sensor_tr_883_1st_1238,2048,3520,1472,0,1472,no anomalies in evaluated interval
+benchmark_matched,277_NEK_id_1_WebService_tr_500_1st_17,992,1056,64,0,64,no anomalies in evaluated interval
+benchmark_matched,278_NEK_id_2_WebService_tr_500_1st_64,992,1056,64,0,64,no anomalies in evaluated interval
+benchmark_matched,279_NEK_id_3_WebService_tr_500_1st_974,992,1056,64,64,0,all points anomalous; official metric has no defined sequence
+benchmark_matched,281_NEK_id_5_WebService_tr_500_1st_974,992,1056,64,64,0,all points anomalous; official metric has no defined sequence
+benchmark_matched,283_NEK_id_7_WebService_tr_500_1st_777,992,1056,64,64,0,all points anomalous; official metric has no defined sequence
+benchmark_matched,284_NEK_id_8_WebService_tr_500_1st_976,992,1056,64,64,0,all points anomalous; official metric has no defined sequence
+benchmark_matched,285_NEK_id_9_WebService_tr_500_1st_780,992,1056,64,64,0,all points anomalous; official metric has no defined sequence
+benchmark_matched,551_YAHOO_id_1_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,552_YAHOO_id_2_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,562_YAHOO_id_12_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,570_YAHOO_id_20_Synthetic_tr_500_1st_658,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,571_YAHOO_id_21_Synthetic_tr_500_1st_623,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,603_YAHOO_id_53_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,658_YAHOO_id_108_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,672_YAHOO_id_122_WebService_tr_500_1st_857,992,1664,672,0,672,no anomalies in evaluated interval
+benchmark_matched,680_YAHOO_id_130_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,701_YAHOO_id_151_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,755_YAHOO_id_205_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,780_YAHOO_id_230_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,788_YAHOO_id_238_WebService_tr_500_1st_973,992,1664,672,0,672,no anomalies in evaluated interval
+benchmark_matched,797_YAHOO_id_247_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+benchmark_matched,806_YAHOO_id_256_Synthetic_tr_500_1st_893,992,1408,416,0,416,no anomalies in evaluated interval
+causal_state,850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995,2048,14720,12672,0,12672,no anomalies in evaluated interval
+causal_state,859_OPPORTUNITY_id_18_HumanActivity_tr_895_1st_995,2048,14720,12672,0,12672,no anomalies in evaluated interval

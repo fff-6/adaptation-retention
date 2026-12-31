@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+threadpoolctl>=3.0
+# Optional, only for data_preparation/extract_latents.py (GPU recommended):
+# torch>=2.2
+# momentfm  (AutonLab MOMENT: pip install momentfm)
