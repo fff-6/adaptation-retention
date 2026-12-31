@@ -125,7 +125,7 @@ def threshold_only():
     assert len(df) == 20 and sorted(df.seed) == list(range(60, 80))
     df['paired_recall8_minus16'] = df.tail_recall8 - df.tail_recall16
     df.to_csv(RESD / 'threshold_only_per_seed.csv', index=False)
-    rng = np.random.default_rng(20261222)
+    rng = np.random.default_rng(20261229)  # matches the manuscript appendix
     ix = rng.integers(0, 20, (20000, 20))
     delta = df.paired_recall8_minus16.to_numpy()
     dump(RESD / 'threshold_only_summary.json',
