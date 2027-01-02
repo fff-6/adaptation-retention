@@ -1,0 +1,14 @@
+study,source_item,cohort,n_events,mean_tail_post_fraction,total_tail_windows,post_tail_windows,mean_forward_coverage,min_forward_coverage,incomplete_forward_events,pooled_tail_post_fraction
+Section 5.1 real persistent events,Figure 2,candidate_only_92,92,0.6063421079725427,1308,783,0.9904055962066733,0.8815384615384615,36,0.5986238532110092
+Section 5.1 real persistent events,Figure 2,selected_69,69,0.4359024583449136,926,400,0.989494689997697,0.764792899408284,22,0.4319654427645788
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,10,1.0,120,120,1.0,1.0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,10,0.9199999999999999,106,102,1.0,1.0,0,0.9622641509433962
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,10,1.0,120,120,1.0,1.0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,10,1.0,120,120,1.0,1.0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,1,1.0,16,16,1.0,1.0,0,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,40,0.6666666666666666,960,640,1.0,1.0,0,0.6666666666666666
+Section 5.5 representation geometry,Table 3 v4b,v4b,30,0.5333333333333333,960,480,1.0,1.0,0,0.5
+Section 5.5 representation geometry,Table 3 v6,v6,160,0.9166666666666666,2480,2160,1.0,1.0,0,0.8709677419354839
+Section 6.3 historical verification,Table 4,B16,20,0.5333333333333333,640,320,1.0,1.0,0,0.5
+Section 6.3 historical verification,Table 4,B4,20,0.5333333333333333,640,320,1.0,1.0,0,0.5
+Section 6.3 historical verification,Table 4,B8,20,0.5333333333333333,640,320,1.0,1.0,0,0.5

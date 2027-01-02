@@ -1,0 +1,9 @@
+variant,representation,policy,n_series_or_streams,n_window_evaluable,window_fpr,n_forward_evaluable,forward_point_fpr
+anom,raw,rolling,20,20,1.0,20,1.0
+anom,raw,static,20,20,1.0,20,1.0
+anom,stats,rolling,20,20,0.0015625,20,0.05321092036732454
+anom,stats,static,20,20,1.0,20,1.0
+pure,raw,rolling,20,20,1.0,20,1.0
+pure,raw,static,20,20,1.0,20,1.0
+pure,stats,rolling,20,20,0.0,20,0.037608225108225105
+pure,stats,static,20,20,0.95,20,0.95

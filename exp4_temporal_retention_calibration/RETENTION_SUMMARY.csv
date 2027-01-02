@@ -1,0 +1,217 @@
+study,source_item,cohort,calibration,representation,policy,metric,n_rows,n_evaluable,mean_recall,detected,evaluable_support,post_event_support,post_event_detected,pooled_recall
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,rolling,event_internal_head,92,92,0.1887409088496045,198,894,0,0,0.2214765100671141
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,rolling,event_internal_tail,92,92,0.1703648103104625,128,900,0,0,0.14222222222222222
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,rolling,forward_point_head,92,92,0.17932691319652785,16599,69454,0,0,0.2389927146024707
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,rolling,forward_point_tail,92,92,0.1738830037930334,8228,70331,0,0,0.1169896631641808
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,rolling,window_overlap_head,92,92,0.20013196096316302,272,1269,0,0,0.21434200157604413
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,rolling,window_overlap_tail,92,92,0.12974423748081038,130,1308,783,76,0.09938837920489296
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,static,event_internal_head,92,92,0.3110401072357594,341,894,0,0,0.3814317673378076
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,static,event_internal_tail,92,92,0.5337203557312253,497,900,0,0,0.5522222222222222
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,static,forward_point_head,92,92,0.2985699079133304,32514,69454,0,0,0.4681371843234371
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,static,forward_point_tail,92,92,0.5161682720239108,43694,70331,0,0,0.6212623167593238
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,static,window_overlap_head,92,92,0.38389118412136314,546,1269,0,0,0.4302600472813239
+Section 5.1 real persistent events,Figure 2,candidate_only_92,original_prefix,MOMENT pooled,static,window_overlap_tail,92,92,0.39798517025978664,542,1308,783,250,0.41437308868501527
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,rolling,event_internal_head,69,69,0.8249371803719631,584,715,0,0,0.8167832167832167
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,rolling,event_internal_tail,69,69,0.41865742952699475,227,707,0,0,0.32107496463932106
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,rolling,forward_point_head,69,69,0.7814352582359515,46942,57756,0,0,0.8127640418311517
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,rolling,forward_point_tail,69,69,0.4313406574355023,20386,58481,0,0,0.34859185034455636
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,rolling,window_overlap_head,69,69,0.7956257569748618,691,896,0,0,0.7712053571428571
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,rolling,window_overlap_tail,69,69,0.368199632138251,318,926,400,198,0.3434125269978402
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,static,event_internal_head,69,69,0.9433110367892977,678,715,0,0,0.9482517482517483
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,static,event_internal_tail,69,69,0.9793756967670012,689,707,0,0,0.9745403111739745
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,static,forward_point_head,69,69,0.9029438545879687,53336,57756,0,0,0.9234711545120853
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,static,forward_point_tail,69,69,0.979812429624426,57221,58481,0,0,0.9784545407910261
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,static,window_overlap_head,69,69,0.9531353604243629,853,896,0,0,0.9520089285714286
+Section 5.1 real persistent events,Figure 2,selected_69,original_prefix,MOMENT pooled,static,window_overlap_tail,69,69,0.9110246755707114,838,926,400,324,0.9049676025917927
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,rolling,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,rolling,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,rolling,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,rolling,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,rolling,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,rolling,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,static,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,static,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,raw,static,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,rolling,event_internal_head,5,5,0.15,3,20,0,0,0.15
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,rolling,event_internal_tail,5,5,0.4,8,20,0,0,0.4
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,rolling,forward_point_head,5,5,0.1390625,89,640,0,0,0.1390625
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,rolling,forward_point_tail,5,5,0.3828125,245,640,0,0,0.3828125
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,rolling,window_overlap_head,5,5,0.2,12,60,20,1,0.2
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,rolling,window_overlap_tail,5,5,0.05,3,60,60,3,0.05
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,static,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,static,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D0,original_prefix,stats,static,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,rolling,event_internal_head,5,5,1.0,19,19,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,rolling,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,rolling,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,rolling,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,rolling,window_overlap_head,5,5,1.0,53,53,16,16,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,rolling,window_overlap_tail,5,5,1.0,53,53,51,51,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,static,event_internal_head,5,5,1.0,19,19,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,static,window_overlap_head,5,5,1.0,53,53,16,16,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,raw,static,window_overlap_tail,5,5,1.0,53,53,51,51,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,rolling,event_internal_head,5,5,0.1,2,19,0,0,0.10526315789473684
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,rolling,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,rolling,forward_point_head,5,5,0.0125,8,640,0,0,0.0125
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,rolling,forward_point_tail,5,5,0.9765625,625,640,0,0,0.9765625
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,rolling,window_overlap_head,5,5,0.4133333333333334,22,53,16,2,0.41509433962264153
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,rolling,window_overlap_tail,5,5,0.12,3,53,51,1,0.05660377358490566
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,static,event_internal_head,5,5,1.0,19,19,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,static,window_overlap_head,5,5,1.0,53,53,16,16,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D1024,original_prefix,stats,static,window_overlap_tail,5,5,1.0,53,53,51,51,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,rolling,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,rolling,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,rolling,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,rolling,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,rolling,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,rolling,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,static,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,static,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,raw,static,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,rolling,event_internal_head,5,5,0.05,1,20,0,0,0.05
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,rolling,event_internal_tail,5,5,0.6,12,20,0,0,0.6
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,rolling,forward_point_head,5,5,0.0078125,5,640,0,0,0.0078125
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,rolling,forward_point_tail,5,5,0.5875,376,640,0,0,0.5875
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,rolling,window_overlap_head,5,5,0.25,15,60,20,2,0.25
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,rolling,window_overlap_tail,5,5,0.0,0,60,60,0,0.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,static,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,static,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D128,original_prefix,stats,static,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,rolling,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,rolling,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,rolling,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,rolling,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,rolling,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,rolling,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,static,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,static,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,raw,static,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,rolling,event_internal_head,5,5,0.05,1,20,0,0,0.05
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,rolling,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,rolling,forward_point_head,5,5,0.0109375,7,640,0,0,0.0109375
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,rolling,forward_point_tail,5,5,0.946875,606,640,0,0,0.946875
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,rolling,window_overlap_head,5,5,0.4166666666666667,25,60,20,4,0.4166666666666667
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,rolling,window_overlap_tail,5,5,0.0,0,60,60,0,0.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,static,event_internal_head,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,static,event_internal_tail,5,5,1.0,20,20,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,static,forward_point_head,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,static,forward_point_tail,5,5,1.0,640,640,0,0,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,static,window_overlap_head,5,5,1.0,60,60,20,20,1.0
+Section 5.1 synthetic adaptation-retention,benign-shift anomaly arm,D512,original_prefix,stats,static,window_overlap_tail,5,5,1.0,60,60,60,60,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,beta,event_internal_head,1,1,1.0,8,8,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,beta,event_internal_tail,1,1,1.0,8,8,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,beta,forward_point_head,1,1,1.0,256,256,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,beta,forward_point_tail,1,1,1.0,256,256,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,beta,window_overlap_head,1,1,1.0,16,16,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,beta,window_overlap_tail,1,1,1.0,16,16,16,16,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,rolling,event_internal_head,1,1,1.0,8,8,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,rolling,event_internal_tail,1,1,1.0,8,8,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,rolling,forward_point_head,1,1,1.0,256,256,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,rolling,forward_point_tail,1,1,1.0,256,256,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,rolling,window_overlap_head,1,1,1.0,16,16,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,rolling,window_overlap_tail,1,1,1.0,16,16,16,16,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,static,event_internal_head,1,1,1.0,8,8,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,static,event_internal_tail,1,1,1.0,8,8,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,static,forward_point_head,1,1,1.0,256,256,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,static,forward_point_tail,1,1,1.0,256,256,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,static,window_overlap_head,1,1,1.0,16,16,0,0,1.0
+Section 5.4 contamination counterexample,Figure 4,median_absorption,original_prefix,MOMENT pooled,static,window_overlap_tail,1,1,1.0,16,16,16,16,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T16,raw,rolling_T16,event_internal_head,20,20,1.0,300,300,0,0,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T16,raw,rolling_T16,event_internal_tail,20,20,1.0,320,320,0,0,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T16,raw,rolling_T16,forward_point_head,20,20,1.0,10240,10240,0,0,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T16,raw,rolling_T16,forward_point_tail,20,20,1.0,10240,10240,0,0,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T16,raw,rolling_T16,window_overlap_head,20,20,1.0,460,460,0,0,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T16,raw,rolling_T16,window_overlap_tail,20,20,1.0,480,480,320,320,1.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T8,raw,rolling_T8,event_internal_head,20,20,0.0,0,300,0,0,0.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T8,raw,rolling_T8,event_internal_tail,20,20,0.15625,50,320,0,0,0.15625
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T8,raw,rolling_T8,forward_point_head,20,20,0.0,0,10240,0,0,0.0
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T8,raw,rolling_T8,forward_point_tail,20,20,0.15625,1600,10240,0,0,0.15625
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T8,raw,rolling_T8,window_overlap_head,20,20,0.008695652173913044,4,460,0,0,0.008695652173913044
+Section 5.5 fixed-trajectory calibration,threshold-only,v6_L1024_C8,rolling_T8,raw,rolling_T8,window_overlap_tail,20,20,0.1125,54,480,320,8,0.1125
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,moment,rolling,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,moment,rolling,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,moment,rolling,forward_point_head,10,10,0.703125,4800,7680,0,0,0.625
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,moment,rolling,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,moment,rolling,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,moment,rolling,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,raw,rolling,event_internal_head,10,10,0.0,0,230,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,raw,rolling,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,raw,rolling,forward_point_head,10,10,0.0,0,7680,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,raw,rolling,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,raw,rolling,window_overlap_head,10,10,0.0,0,310,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,raw,rolling,window_overlap_tail,10,10,0.0,0,320,160,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,stats,rolling,event_internal_head,10,10,0.0,0,230,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,stats,rolling,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,stats,rolling,forward_point_head,10,10,0.0,0,7680,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,stats,rolling,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,stats,rolling,window_overlap_head,10,10,0.0,0,310,0,0,0.0
+Section 5.5 representation geometry,Table 3 v4b,v4b,original_prefix_8,stats,rolling,window_overlap_tail,10,10,0.005,2,320,160,2,0.00625
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,raw,rolling,event_internal_head,80,80,1.0,520,520,0,0,1.0
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,raw,rolling,event_internal_tail,80,80,0.8453125,402,600,0,0,0.67
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,raw,rolling,forward_point_head,80,80,0.81640625,17312,19200,0,0,0.9016666666666666
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,raw,rolling,forward_point_tail,80,80,0.8453125,12864,19200,0,0,0.67
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,raw,rolling,window_overlap_head,80,80,0.9407608695652174,1051,1160,200,200,0.9060344827586206
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,raw,rolling,window_overlap_tail,80,80,0.9369791666666666,1126,1240,1080,1055,0.9080645161290323
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,stats,rolling,event_internal_head,80,80,0.33238095238095233,210,520,0,0,0.40384615384615385
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,stats,rolling,event_internal_tail,80,80,0.28515625,108,600,0,0,0.18
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,stats,rolling,forward_point_head,80,80,0.3109375,7296,19200,0,0,0.38
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,stats,rolling,forward_point_tail,80,80,0.28515625,3456,19200,0,0,0.18
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,stats,rolling,window_overlap_head,80,80,0.39365612648221343,420,1160,200,103,0.3620689655172414
+Section 5.5 representation geometry,Table 3 v6,v6,original_prefix_16,stats,rolling,window_overlap_tail,80,80,0.0178125,24,1240,1080,23,0.01935483870967742
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,no_propagation,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,no_propagation,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,no_propagation,forward_point_head,10,10,0.728125,4992,7680,0,0,0.65
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,no_propagation,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,no_propagation,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,no_propagation,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,forward_point_head,10,10,0.728125,4992,7680,0,0,0.65
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 6.3 historical verification,Table 4,B16,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,no_propagation,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,no_propagation,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,no_propagation,forward_point_head,10,10,0.703125,4800,7680,0,0,0.625
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,no_propagation,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,no_propagation,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,no_propagation,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,forward_point_head,10,10,0.703125,4800,7680,0,0,0.625
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 6.3 historical verification,Table 4,B4,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,no_propagation,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,no_propagation,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,no_propagation,forward_point_head,10,10,0.703125,4800,7680,0,0,0.625
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,no_propagation,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,no_propagation,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,no_propagation,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,event_internal_head,10,10,0.7419354838709677,150,230,0,0,0.6521739130434783
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,event_internal_tail,10,10,0.0,0,240,0,0,0.0
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,forward_point_head,10,10,0.703125,4800,7680,0,0,0.625
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,forward_point_tail,10,10,0.0,0,7680,0,0,0.0
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,window_overlap_head,10,10,0.5183946488294315,150,310,0,0,0.4838709677419355
+Section 6.3 historical verification,Table 4,B8,original_prefix_positive_q95,MOMENT pooled,schedule_controlled,window_overlap_tail,10,10,0.5,150,320,160,150,0.46875

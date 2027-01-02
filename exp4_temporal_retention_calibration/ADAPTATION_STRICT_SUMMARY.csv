@@ -1,0 +1,5 @@
+representation,policy,window_overlap_tail_count,window_overlap_tail_mean,event_internal_tail_count,event_internal_tail_mean,forward_point_tail_count,forward_point_tail_mean
+raw,rolling,20,1.0,20,1.0,20,1.0
+raw,static,20,1.0,20,1.0,20,1.0
+stats,rolling,20,0.042499999999999996,20,0.75,20,0.7234375
+stats,static,20,1.0,20,1.0,20,1.0

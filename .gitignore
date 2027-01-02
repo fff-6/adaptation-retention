@@ -2,13 +2,18 @@
 data/
 third_party/TSB-AD/
 
-# regenerable outputs
-figures/*.pdf
-figures/*.png
+# large regenerable experiment artifacts
+exp5_verification_expansion/data/
+exp5_verification_expansion/trajectories/
 **/trajectories/
+**/__pycache__/
 *.log
 
+# figure previews (PDFs are kept)
+figures/*.png
+exp4_temporal_retention_calibration/figures/*.png
+exp5_verification_expansion/FIGURES/*.png
+
 # python
-__pycache__/
 *.pyc
 .ipynb_checkpoints/

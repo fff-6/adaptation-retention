@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "manuscript_written_by_this_experiment": false,
+  "independent_streams": 540,
+  "robustness_streams": 108,
+  "main_runs": 4860,
+  "robustness_runs": 3564,
+  "total_runs": 8424,
+  "paired_comparisons": 2808,
+  "verified_trajectory_files": 8424,
+  "safe_npz_without_pickle": true,
+  "query_pairs_identical": true,
+  "all_strict_events_evaluable": true,
+  "figure_files": 12,
+  "confirmatory_bootstrap_streams": 540,
+  "validated_utc": "2027-01-02T02:38:33.813674+00:00"
+}

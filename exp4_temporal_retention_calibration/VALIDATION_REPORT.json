@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "required_deliverables": true,
+  "manuscript_written_by_this_experiment": false,
+  "old_manuscript_snapshot_is_not_run_baseline": true,
+  "old_snapshot_matching_files": [
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\figures\\fig1_absorption.pdf",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\figures\\fig1_motivation.pdf"
+  ],
+  "old_snapshot_different_files": [
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\main.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\references.bib",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\build\\main.pdf",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\01_introduction.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\02_related_work.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\03_problem_formulation.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\04_temporal_consistency.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\05_adaptation_retention.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\06_sparse_verification.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\07_discussion.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\sections\\08_conclusion.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\appendix\\appendix.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\appendix\\supplementary_source.tex",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\figures\\fig3_memory_dynamics.pdf"
+  ],
+  "old_snapshot_missing_files": [
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\figures\\fig1_motivation.png",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\figures\\fig3_verification.pdf",
+    "E:\\02 科研项目、论文\\01 时序模型\\时序但是挂机\\paper_rewrite\\figures\\fig5_capacity.pdf"
+  ],
+  "retention_metric_rows": 4170,
+  "event_support_rows": 492,
+  "real_candidate_events": 161,
+  "real_selected_events": 69,
+  "unevaluable_metric_rows": 0,
+  "real_max_original_recall_error": 1.1102230246251563e-16,
+  "real_max_original_window_fpr_error": 0.0,
+  "table3_max_original_recall_error": 0.0,
+  "verification_max_error": 8.326672684688674e-17,
+  "calibration_max_threshold_error": 4.440892098500626e-16,
+  "calibration_runs": 760,
+  "neighbor_distance_rows": 145920,
+  "distance_matrices_complete": true,
+  "strict_supports_disjoint": true,
+  "figure_files": 8,
+  "minimum_forward_point_coverage": 0.764792899408284,
+  "validated_utc": "2027-01-02T01:43:19.433813+00:00"
+}

@@ -7,48 +7,46 @@ Reproducibility package for the manuscript
 
 ## What this study finds
 
-Memory-based online anomaly detectors update their reference memory to track
-distribution shifts, but the same updates can gradually absorb persistent
+Memory-based online anomaly detectors adapt to distribution shifts by updating
+their reference memory, but the same updates can gradually absorb persistent
 anomalies. This package reproduces the three lines of evidence behind that claim:
 
 1. **Temporal evaluation audit (Section 4).** Across 350 real-world TSB-AD-U
    series, retrospectively assigning window scores to earlier time points
-   increases macro-average VUS-PR by 45.9%–82.7% and reverses detector rankings.
-2. **Adaptation–retention mechanism (Section 5).** Memory contamination is
-   organized by anomaly duration relative to the memory-replacement time scale,
-   but its detection consequences depend on representation geometry and score
-   calibration — identical contamination can yield opposite detection outcomes,
-   and the effect is also observed on real benchmark events.
-3. **Budget-constrained verification (Section 6).** Simulated external
-   verification with verdict propagation can eliminate anomalous memory writes,
-   yet tail recall stays unchanged: memory integrity and sustained anomaly
-   detectability are separate criteria.
+   increases macro-average VUS-PR by 45.9%–82.7% and changes detector rankings.
+2. **Adaptation–retention mechanism (Section 5).** Event-internal evaluation
+   reveals substantial losses of sustained anomaly sensitivity under rolling
+   memory in selected persistent real-world events. Memory contamination is
+   organized by anomaly exposure relative to the memory-replacement time scale,
+   while neighborhood geometry and calibration govern its detection
+   consequences — insufficient phase coverage alone can produce an abrupt
+   calibration-threshold jump.
+3. **Budget-constrained verification (Section 6).** Across 540 independent
+   synthetic streams, matched-query verdict propagation substantially reduces
+   memory contamination (0.247 → 0.073); detection gains are concentrated in
+   particular anomaly conditions and come with fewer normal admissions.
 
 ## Repository layout
 
 ```
 adaptation-retention/
-├── exp1_temporal_consistency/   # Section 4 evidence (contribution 1)
-│   ├── scripts/                 #   final-validation pipeline (+ frozen PROTOCOL.md)
-│   └── results/                 #   aggregate audit tables (large per-event CSVs gzipped)
-├── exp2_adaptation_retention/   # Section 5 evidence (contribution 2)
-│   ├── scripts/                 #   synthetic generator, memory replays, geometry,
-│   │                            #   threshold-only, real-data validation, calibration audit
-│   └── results/
-├── exp3_verification/           # Section 6 evidence (contribution 3)
-│   ├── scripts/                 #   schedule-controlled (matched-query) verification replay
-│   └── results/
-├── figures/                     # scripts that regenerate every manuscript figure
-├── legacy/                      # original experiment implementations (provenance;
-│   │                            #   imported as libraries by the entry points above)
-│   └── results/                 # archived experiment CSVs used as inputs
-├── src/driftgate/               # shared library (scoring, latents, synthetic generators, TSB-AD IO)
-├── data_preparation/            # one-off latent-cache extraction (GPU)
-├── results/shared/              # cross-chapter tables (e.g., Table 1 source)
-├── docs/                        # experiment inventory
-├── DATA.md                      # how to obtain the 350-series benchmark and caches
-└── third_party/                 # TSB-AD is fetched separately (see DATA.md)
+├── exp1_temporal_consistency/        # Section 4: benchmark audit (350 TSB-AD-U series)
+├── exp2_adaptation_retention/        # Section 5: controlled memory dynamics (original protocols)
+├── exp3_verification/                # Section 6: historical matched-query replay + extended audit
+├── exp4_temporal_retention_calibration/  # Section 5: strict event-internal metrics,
+│                                     #   calibration mechanism (Figures 3, 5, 6)
+├── exp5_verification_expansion/      # Section 6.3: 540-stream verification expansion
+├── figures/                          # figure scripts (regenerate manuscript figures)
+├── legacy/                           # original experiment implementations (provenance)
+├── src/driftgate/                    # shared library (scoring, latents, generators, TSB-AD IO)
+├── data_preparation/                 # one-off latent-cache extraction (GPU)
+├── results/shared/                   # cross-chapter tables
+├── docs/                             # experiment inventory
+├── DATA.md                           # how to obtain benchmark series and caches
+└── third_party/                      # TSB-AD is fetched separately (see DATA.md)
 ```
+
+Each `exp*` directory has its own README with run order and key results.
 
 ## Quickstart
 
@@ -64,7 +62,7 @@ python exp2_adaptation_retention/scripts/make_synthetic.py            # syntheti
 # 3. smoke test (CPU, minutes)
 python exp2_adaptation_retention/scripts/mechanism_checks.py          # threshold-only + adaptation arms
 python exp2_adaptation_retention/scripts/calibration_audit.py         # calibration-overlap robustness
-python figures/fig3_memory_dynamics.py                                # regenerate Figure 3 from shipped CSVs
+python figures/plot_new_result_figures.py                             # Figures 2 and 7 with built-in checks
 ```
 
 Scripts resolve paths relative to the repository root; large data default to
@@ -79,63 +77,57 @@ Scripts resolve paths relative to the repository root; large data default to
 
 ## Claim → evidence map
 
-### Contribution 1 — temporal score assignment (Section 4)
+### Section 4 — temporal score assignment
 
 | Manuscript item | Script(s) | Key inputs | Shipped results |
 |---|---|---|---|
 | Table 1 (forward vs retrospective VUS-PR, 350 series) | `legacy/section4_corrected/` → `exp1*/scripts/recover_and_compare.py` | `data/tsbadu_latents/`, TSB-AD-U labels | `results/shared/temporal_protocol_comparison.csv`, `legacy/results/section4_corrected/` |
-| Supplementary Table S4 (event-level misses/delays/FPR) | `exp1*/scripts/summarize.py` | labels + recovered scores | `exp1*/results/benchmark_events_restored.csv.gz`, `event_detection_budgets.csv` |
+| Figure 2 (assignment and ranking) | `figures/plot_new_result_figures.py` | shipped CSVs (built-in value checks) | `figures/fig_temporal_score_assignment.pdf` |
 | Table 2 (four assignment schemes, common interval) | `exp1*/scripts/recover_and_compare.py` (protocol step 4) | latents + labels | `exp1*/results/mapping_*.csv` |
 | Label-independent / fixed-stride robustness | `exp1*/scripts/recover_and_compare.py` (protocol steps 5–6) | latents + labels | `exp1*/results/causal_eligibility.csv`, `mapping_macro_summary.csv` |
+| Supplementary Table S4 (event-level statistics) | `exp1*/scripts/summarize.py` | labels + recovered scores | `exp1*/results/benchmark_events_restored.csv.gz`, `event_detection_budgets.csv` |
 
-The frozen analysis protocol (seeds, eligibility rules, mapping definitions) is
-`exp1_temporal_consistency/scripts/PROTOCOL.md`.
+The frozen analysis protocol is `exp1_temporal_consistency/scripts/PROTOCOL.md`.
 
-### Contribution 2 — contamination vs detectability (Section 5)
+### Section 5 — contamination, retention, and calibration
 
 | Manuscript item | Script(s) | Key inputs | Shipped results |
 |---|---|---|---|
-| Figure 2 (real-world persistence analysis) | `exp2*/scripts/realdata_tail_recall.py` → `figures/fig_realdata_absorption.py` | latents + labels | `exp2*/results/realdata_tailrecall/` |
-| Figure 3 (memory contamination dynamics, R²=0.833) | `exp2*/scripts/replay_memory_dynamics.py` → `figures/fig3_memory_dynamics.py` | synthetic suites + latents | `exp2*/results/memory_replay/` |
-| Figure 4 (contamination without detection loss) | `exp2*/scripts/reconstruct_trajectories.py` → `figures/fig_absorption_dynamics.py` | `data/synthetic/v2*`, latents | `exp2*/results/trajectory_*.csv`, `anomaly_absorption_trajectory.npz` |
-| Table 3 (representation geometry) | `legacy/m6_e02_e03_geometry.py` | `data/synthetic/{v4b,v6}*` | `legacy/results/e02_geometry.csv` |
-| Calibration-only tail-recall contrast (1.000→0.113) | `exp2*/scripts/mechanism_checks.py` | `data/synthetic/v6` | `exp2*/results/threshold_only_*` |
-| Adaptation-vs-retention arms (FPR 0.95→0; recall 1.0→0.043) | `exp2*/scripts/mechanism_checks.py` | `legacy/results/r045_p1_drift_scale.csv` | `exp2*/results/adaptation_retention_*` |
+| Figure 3 (real-world persistence, strict event-internal recall) | `exp4*/scripts/run_retention_audit.py` → `analyze_and_plot.py` | latents + labels | `exp4*/REALDATA_STRICT_SUMMARY.csv` |
+| Figure 4 (memory contamination dynamics, R²=0.833) | `exp2*/scripts/replay_memory_dynamics.py` → `figures/fig3_memory_dynamics.py` | synthetic suites + latents | `exp2*/results/memory_replay/` |
+| Figure 5 (contamination without detection loss; window audit) | `exp2*/scripts/reconstruct_trajectories.py`; audit in `exp4*/scripts/` | `data/synthetic/v2*`, latents | `exp4*/FIGURE4_*.csv` |
+| Figure 6 (phase-coverage calibration mechanism) | `exp4*/scripts/run_calibration_experiments.py` → `analyze_and_plot.py` | `data/synthetic/v6` | `exp4*/CALIBRATION_*.csv` |
+| Table 3 (representation geometry; strict recall) | `legacy/m6_e02_e03_geometry.py`; strict re-score in `exp4*/scripts/` | `data/synthetic/{v4b,v6}*` | `legacy/results/e02_geometry.csv`, `exp4*/TABLE3_STRICT_SUMMARY.csv` |
+| Threshold-only calibration contrast | `exp2*/scripts/mechanism_checks.py`; strict variant in `exp4*/scripts/` | `data/synthetic/v6` | `exp2*/results/threshold_only_*`, `exp4*/CALIBRATION_KEY_COMPARISONS.csv` |
 | Appendix calibration audits (self-excluded / index-excluded) | `exp2*/scripts/calibration_audit.py` | `data/synthetic/{v4b,v6}*` | `exp2*/results/calibration_audit/` |
 
-### Contribution 3 — budget-constrained verification (Section 6)
+### Section 6 — budget-constrained verification
 
 | Manuscript item | Script(s) | Key inputs | Shipped results |
 |---|---|---|---|
-| Table 4 (matched-query write accounting, ERR→0, tail recall 0.50) | `exp3*/scripts/schedule_controlled_ablation.py` | `data/synthetic/v4b*` latents | `exp3*/results/verification_audit/` |
+| Table 4 (historical 10-stream matched-query replay) | `exp3*/scripts/schedule_controlled_ablation.py` | `data/synthetic/v4b*` latents | `exp3*/results/verification_audit/` |
+| Audit of the historical replay (strict recall 0/0) | `exp3*/extended_validation/code/audit_original.py` | shipped audit data | `exp3*/extended_validation/ORIGINAL_AUDIT_DATA/` |
+| Figure 7 (memory-integrity–detection decoupling) | `figures/plot_new_result_figures.py` | shipped CSVs (built-in value checks) | `figures/fig_memory_integrity_decoupling.pdf` |
+| Section 6.3 expansion (540 streams; Figure 8; appendix robustness figure) | `exp5*/scripts/run_experiments.py` → `build_paired_analysis.py` → `plot_results.py` | regenerated streams (`exp5*/scripts/generate_streams.py`) | `exp5*/PAIRED_COMPARISON.csv`, `STATISTICAL_SUMMARY.csv`, `FIGURES/` |
 
 Supplementary visualizations from earlier manuscript versions are kept under
-`figures/`: `fig_temporal_assignment.py` (Table 1 slope chart),
-`fig_geometry_calibration.py` (Table 3 scatter), and
-`fig_verification_decoupling.py` (matched-query paired panels).
-
-## Reproducing figures without recomputation
-
-All figure scripts run CPU-only against the shipped aggregate CSVs:
-
-```bash
-cd figures
-for f in fig_temporal_assignment fig3_memory_dynamics fig_absorption_dynamics \
-         fig_geometry_calibration fig_verification_decoupling fig_realdata_absorption; do
-  python $f.py
-done
-```
+`figures/`: `fig_temporal_assignment.py`, `fig_geometry_calibration.py`,
+`fig_verification_decoupling.py`, `fig_absorption_dynamics.py`, and
+`fig_realdata_absorption.py` (superseded by the strict analyses of Experiment 4).
 
 ## Data and compute notes
 
-- The 350-series latent cache (~25 GB) and synthetic latent caches are **not**
-  in this repository; see `DATA.md` for download/regeneration.
+- The 350-series latent cache (~25 GB), the synthetic latent caches, and the
+  540-stream expansion data (~11 GB) are **not** in this repository; see
+  `DATA.md` for download/regeneration.
 - All analysis entry points are CPU-only. Only the one-off latent extraction
   (`data_preparation/extract_latents.py`) benefits from a GPU.
-- Statistical resampling uses seed `20261222` with 20,000 paired bootstrap draws.
+- Statistical resampling: 20,000 paired bootstrap draws (seed 20261229 for
+  retention/calibration analyses; seed 20270102 for the 540-stream expansion).
+  Real-world events are resampled clustered by series.
 
 ## License and citation
 
 Code is released under the MIT license (`LICENSE`). Third-party TSB-AD code is
-distributed under its own license. If you use this package, please cite the
-manuscript (see `CITATION.cff`).
+distributed under its own license (Apache-2.0). If you use this package,
+please cite the manuscript (see `CITATION.cff`).

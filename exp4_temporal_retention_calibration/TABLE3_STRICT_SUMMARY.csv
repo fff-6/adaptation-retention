@@ -1,0 +1,6 @@
+cohort,representation,window_overlap_tail_count,window_overlap_tail_mean,event_internal_tail_count,event_internal_tail_mean,forward_point_tail_count,forward_point_tail_mean
+v4b,moment,10,0.5,10,0.0,10,0.0
+v4b,raw,10,0.0,10,0.0,10,0.0
+v4b,stats,10,0.005,10,0.0,10,0.0
+v6,raw,80,0.9369791666666666,80,0.8453125,80,0.8453125
+v6,stats,80,0.017812499999999995,80,0.28515625,80,0.28515625

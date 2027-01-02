@@ -48,6 +48,19 @@ python data_preparation/extract_latents.py --suite synthetic/v4b
 
 or download them from the same archive as the benchmark cache.
 
+## 2b. Verification-expansion streams (Experiment 5)
+
+The 540-stream suite (~11 GB with caches) is not archived; regenerate it and
+run the pipeline with:
+
+```bash
+python exp5_verification_expansion/scripts/generate_streams.py
+python exp5_verification_expansion/scripts/run_experiments.py
+```
+
+Aggregate results are shipped (`STREAM_LEVEL_RESULTS.csv`,
+`PAIRED_COMPARISON.csv`, `STATISTICAL_SUMMARY.csv`, `FIGURE_DATA/`).
+
 ## 3. Layout expected by the scripts
 
 ```

@@ -1,0 +1,13 @@
+duration,cohort,policy,window_overlap_tail_count,window_overlap_tail_mean,event_internal_tail_count,event_internal_tail_mean,forward_point_tail_count,forward_point_tail_mean
+1024.0,B16,no_propagation,5,0.625,5,0.0,5,0.0
+1024.0,B16,schedule_controlled,5,0.625,5,0.0,5,0.0
+1024.0,B4,no_propagation,5,0.625,5,0.0,5,0.0
+1024.0,B4,schedule_controlled,5,0.625,5,0.0,5,0.0
+1024.0,B8,no_propagation,5,0.625,5,0.0,5,0.0
+1024.0,B8,schedule_controlled,5,0.625,5,0.0,5,0.0
+2048.0,B16,no_propagation,5,0.375,5,0.0,5,0.0
+2048.0,B16,schedule_controlled,5,0.375,5,0.0,5,0.0
+2048.0,B4,no_propagation,5,0.375,5,0.0,5,0.0
+2048.0,B4,schedule_controlled,5,0.375,5,0.0,5,0.0
+2048.0,B8,no_propagation,5,0.375,5,0.0,5,0.0
+2048.0,B8,schedule_controlled,5,0.375,5,0.0,5,0.0

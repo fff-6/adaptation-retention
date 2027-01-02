@@ -1,0 +1,4 @@
+case,stream_id,config_id,B,selection_rule,delta_tail,delta_margin,delta_post_shift_fpr
+improvement,L2048_weak_none_frequency_shift_r06,original_moment_small,8,largest_tail_improvement,0.9375,0.0002395771443843,
+unchanged,L2048_medium_none_frequency_shift_r00,original_moment_small,8,zero_tail_change_largest_absolute_margin_change,0.0,0.0001896936446428,
+decline_or_adaptation_cost,L1024_weak_post_event_normal_drift_mean_shift_r05,original_moment_small,8,largest_tail_decline,-0.125,-1.0360032320022576e-05,0.0

@@ -1,0 +1,4 @@
+policy,window_overlap_tail_count,window_overlap_tail_mean,event_internal_tail_count,event_internal_tail_mean,forward_point_tail_count,forward_point_tail_mean
+beta,1,1.0,1,1.0,1,1.0
+rolling,1,1.0,1,1.0,1,1.0
+static,1,1.0,1,1.0,1,1.0

@@ -1,0 +1,4 @@
+policy,last_original_window,last_original_availability,contamination_at_last_original,last_internal_window,last_internal_availability,contamination_at_last_internal,mean_contamination_original_tail,mean_contamination_internal_tail
+static,51,2144,0.0,35,1632,0.0,0.0,0.0
+rolling,51,2144,0.96875,35,1632,0.46875,0.734375,0.3714663945389057
+beta,51,2144,0.0,35,1632,0.0,0.0,0.0

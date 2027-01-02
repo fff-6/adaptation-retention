@@ -1,0 +1,3 @@
+policy,n_series_or_streams,n_window_evaluable,window_fpr,n_forward_evaluable,forward_point_fpr
+rolling,337,287,0.13147705175852276,331,0.23153238014569458
+static,337,287,0.2533194938369701,331,0.3880312319862985
