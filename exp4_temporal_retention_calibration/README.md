@@ -2,10 +2,10 @@
 
 Strict, availability-aware re-evaluation supporting the revised Section 5:
 event-internal (strict) tail recall and forward point-level retention for the
-real-world persistence analysis (Figure 3), the contamination audit behind the
-worked example (Figure 5), the phase-coverage calibration mechanism
-(Figure 6), and the strict version of the representation-geometry comparison
-(Table 3).
+real-world retention analysis under three temporal recall definitions
+(Figure 3), the score-availability and contamination audit of the settle-drift
+worked example (Figure 5), the calibration controls (Figure 6), and the strict
+version of the representation-geometry comparison (Table 3).
 
 ## Key results
 

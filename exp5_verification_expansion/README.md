@@ -20,8 +20,7 @@ Bootstrap: 20,000 paired resamples over independent streams, seed 20270102.
 
 - `scripts/` — `generate_streams.py`, `verification_core.py`,
   `run_experiments.py`, `build_paired_analysis.py`, `analyze`/reporting and
-  `plot_results.py` (Figure 8, appendix robustness figure, supplementary
-  panels)
+  `plot_results.py` (Figure 7; Supplementary Figures S1–S2)
 - Aggregate results: `STREAM_LEVEL_RESULTS.csv`, `PAIRED_COMPARISON.csv`,
   `STATISTICAL_SUMMARY.csv`, `ROBUST_STREAM_LEVEL_RESULTS.csv`,
   `MECHANISM_*.csv`, `REPRESENTATIVE_CASES.csv`, `TRAJECTORY_MANIFEST.csv`

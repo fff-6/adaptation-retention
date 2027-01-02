@@ -62,7 +62,7 @@ python exp2_adaptation_retention/scripts/make_synthetic.py            # syntheti
 # 3. smoke test (CPU, minutes)
 python exp2_adaptation_retention/scripts/mechanism_checks.py          # threshold-only + adaptation arms
 python exp2_adaptation_retention/scripts/calibration_audit.py         # calibration-overlap robustness
-python figures/plot_new_result_figures.py                             # Figures 2 and 7 with built-in checks
+python figures/plot_new_result_figures.py                             # Figure 2 with built-in value checks
 ```
 
 Scripts resolve paths relative to the repository root; large data default to
@@ -93,11 +93,11 @@ The frozen analysis protocol is `exp1_temporal_consistency/scripts/PROTOCOL.md`.
 
 | Manuscript item | Script(s) | Key inputs | Shipped results |
 |---|---|---|---|
-| Figure 3 (real-world persistence, strict event-internal recall) | `exp4*/scripts/run_retention_audit.py` → `analyze_and_plot.py` | latents + labels | `exp4*/REALDATA_STRICT_SUMMARY.csv` |
-| Figure 4 (memory contamination dynamics, R²=0.833) | `exp2*/scripts/replay_memory_dynamics.py` → `figures/fig3_memory_dynamics.py` | synthetic suites + latents | `exp2*/results/memory_replay/` |
-| Figure 5 (contamination without detection loss; window audit) | `exp2*/scripts/reconstruct_trajectories.py`; audit in `exp4*/scripts/` | `data/synthetic/v2*`, latents | `exp4*/FIGURE4_*.csv` |
-| Figure 6 (phase-coverage calibration mechanism) | `exp4*/scripts/run_calibration_experiments.py` → `analyze_and_plot.py` | `data/synthetic/v6` | `exp4*/CALIBRATION_*.csv` |
-| Table 3 (representation geometry; strict recall) | `legacy/m6_e02_e03_geometry.py`; strict re-score in `exp4*/scripts/` | `data/synthetic/{v4b,v6}*` | `legacy/results/e02_geometry.csv`, `exp4*/TABLE3_STRICT_SUMMARY.csv` |
+| Figure 3 (real-world retention under three temporal recall definitions) | `exp4*/scripts/run_retention_audit.py` → `analyze_and_plot.py` | latents + labels | `exp4*/REALDATA_STRICT_SUMMARY.csv` |
+| Figure 4 (memory contamination and detection across controlled time scales) | `exp2*/scripts/replay_memory_dynamics.py` → `figures/fig3_memory_dynamics.py` | synthetic suites + latents | `exp2*/results/memory_replay/` |
+| Figure 5 (score availability and pre-update contamination, settle-drift case) | `exp2*/scripts/reconstruct_trajectories.py`; audit in `exp4*/scripts/` | `data/synthetic/v2*`, latents | `exp4*/FIGURE4_*.csv` |
+| Figure 6 (calibration controls; phase-coverage mechanism) | `exp4*/scripts/run_calibration_experiments.py` → `analyze_and_plot.py` | `data/synthetic/v6` | `exp4*/CALIBRATION_*.csv` |
+| Table 3 (matched pre-update contamination and recall under original calibration) | `legacy/m6_e02_e03_geometry.py`; strict re-score in `exp4*/scripts/` | `data/synthetic/{v4b,v6}*` | `legacy/results/e02_geometry.csv`, `exp4*/TABLE3_STRICT_SUMMARY.csv` |
 | Threshold-only calibration contrast | `exp2*/scripts/mechanism_checks.py`; strict variant in `exp4*/scripts/` | `data/synthetic/v6` | `exp2*/results/threshold_only_*`, `exp4*/CALIBRATION_KEY_COMPARISONS.csv` |
 | Appendix calibration audits (self-excluded / index-excluded) | `exp2*/scripts/calibration_audit.py` | `data/synthetic/{v4b,v6}*` | `exp2*/results/calibration_audit/` |
 
@@ -105,15 +105,16 @@ The frozen analysis protocol is `exp1_temporal_consistency/scripts/PROTOCOL.md`.
 
 | Manuscript item | Script(s) | Key inputs | Shipped results |
 |---|---|---|---|
-| Table 4 (historical 10-stream matched-query replay) | `exp3*/scripts/schedule_controlled_ablation.py` | `data/synthetic/v4b*` latents | `exp3*/results/verification_audit/` |
-| Audit of the historical replay (strict recall 0/0) | `exp3*/extended_validation/code/audit_original.py` | shipped audit data | `exp3*/extended_validation/ORIGINAL_AUDIT_DATA/` |
-| Figure 7 (memory-integrity–detection decoupling) | `figures/plot_new_result_figures.py` | shipped CSVs (built-in value checks) | `figures/fig_memory_integrity_decoupling.pdf` |
-| Section 6.3 expansion (540 streams; Figure 8; appendix robustness figure) | `exp5*/scripts/run_experiments.py` → `build_paired_analysis.py` → `plot_results.py` | regenerated streams (`exp5*/scripts/generate_streams.py`) | `exp5*/PAIRED_COMPARISON.csv`, `STATISTICAL_SUMMARY.csv`, `FIGURES/` |
+| Table 4 (matched-query experiment at B=8, 540 streams, policies A/B/C) | `exp5*/scripts/run_experiments.py` → `build_paired_analysis.py` | regenerated streams (`exp5*/scripts/generate_streams.py`) | `exp5*/PAIRED_COMPARISON.csv`, `STATISTICAL_SUMMARY.csv` |
+| Figure 7 (paired outcomes, 540 streams at B=8) | `exp5*/scripts/plot_results.py` | shipped CSVs | `exp5*/FIGURES/fig1_contamination_and_tail_paired.pdf` |
+| Supplementary Figures S1/S2 (representative cases; robustness) | `exp5*/scripts/plot_results.py` | shipped CSVs | `exp5*/FIGURES/fig6_representative_window_mechanisms.pdf`, `fig5_robustness_configurations.pdf` |
+| Historical 10-stream matched-query replay (provenance) | `exp3*/scripts/schedule_controlled_ablation.py`; audit in `exp3*/extended_validation/` | `data/synthetic/v4b*` latents | `exp3*/results/verification_audit/` |
 
 Supplementary visualizations from earlier manuscript versions are kept under
 `figures/`: `fig_temporal_assignment.py`, `fig_geometry_calibration.py`,
-`fig_verification_decoupling.py`, `fig_absorption_dynamics.py`, and
-`fig_realdata_absorption.py` (superseded by the strict analyses of Experiment 4).
+`fig_verification_decoupling.py`, `fig_absorption_dynamics.py`,
+`fig_realdata_absorption.py`, and `fig_memory_integrity_decoupling`
+(superseded by the strict and expanded analyses of Experiments 4–5).
 
 ## Data and compute notes
 

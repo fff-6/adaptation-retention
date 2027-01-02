@@ -1,9 +1,10 @@
 # Experiment 3 — Budget-constrained verification (Section 6)
 
-Reproduces the schedule-controlled (matched-query) verification replay: with
-query times and candidate selections held identical to the no-propagation arm,
-verdict propagation eliminates anomalous memory writes (ERR → 0) while tail
-recall remains unchanged (Table 4).
+Reproduces the historical ten-stream schedule-controlled (matched-query)
+verification replay. The current manuscript's Table 4 reports the 540-stream
+expansion (`exp5_verification_expansion/`); this directory preserves the
+original replay for provenance, with `extended_validation/` auditing its
+write accounting and strict event-internal recall.
 
 ## Run
 
